@@ -1,0 +1,235 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#ff9a9e,#fad0c4,#fbc2eb,#a18cd1);
+    color:#fff;
+    overflow-x:hidden;
+}
+
+/* Loader */
+#loader{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:linear-gradient(135deg,#ff4d6d,#ff8fab);
+}
+
+#loader h1{
+    font-family:'Dancing Script',cursive;
+    font-size:60px;
+}
+
+#loader p{
+    margin:15px 0;
+    font-size:22px;
+}
+
+.heart{
+    font-size:70px;
+    animation:beat 1s infinite;
+}
+
+@keyframes beat{
+    0%,100%{transform:scale(1);}
+    50%{transform:scale(1.3);}
+}
+
+button,.btn{
+    padding:14px 35px;
+    background:#fff;
+    color:#ff2d55;
+    border:none;
+    border-radius:40px;
+    text-decoration:none;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover,.btn:hover{
+    transform:scale(1.05);
+}
+
+/* Hero */
+#hero{
+    height:100vh;
+    background:url("images/photo1.jpg") center/cover no-repeat;
+    position:relative;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.45);
+}
+
+.hero-text{
+    position:relative;
+    text-align:center;
+    z-index:2;
+    padding:20px;
+}
+
+.hero-text h1{
+    font-size:60px;
+    font-family:'Dancing Script',cursive;
+}
+
+.hero-text h2{
+    margin-top:15px;
+    font-size:38px;
+}
+
+.hero-text p{
+    margin:25px auto;
+    max-width:600px;
+}
+
+/* Sections */
+section{
+    padding:80px 20px;
+}
+
+section h1{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:45px;
+    font-family:'Dancing Script',cursive;
+}
+
+/* Gallery */
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    max-width:1200px;
+    margin:auto;
+}
+
+.gallery img{
+    width:100%;
+    border-radius:20px;
+    cursor:pointer;
+    transition:.4s;
+    box-shadow:0 10px 25px rgba(0,0,0,.25);
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+}
+
+/* Letter */
+.letter-box{
+    max-width:900px;
+    margin:auto;
+    padding:30px;
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(10px);
+    border-radius:20px;
+    line-height:2;
+    font-size:20px;
+}
+
+/* Counter */
+.time{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:25px;
+}
+
+.time div{
+    width:130px;
+    padding:20px;
+    border-radius:20px;
+    background:rgba(255,255,255,.2);
+    text-align:center;
+}
+
+.time span{
+    font-size:40px;
+    font-weight:bold;
+}
+
+/* Celebrate */
+#celebrate{
+    text-align:center;
+}
+
+/* Ending */
+#ending{
+    text-align:center;
+    padding-bottom:120px;
+}
+
+#ending h1{
+    font-size:55px;
+}
+
+#ending p{
+    margin:30px auto;
+    max-width:700px;
+    line-height:2;
+    font-size:22px;
+}
+
+/* Floating Hearts */
+.floating-heart{
+    position:fixed;
+    bottom:-20px;
+    color:#fff;
+    font-size:24px;
+    animation:floatUp 8s linear infinite;
+    pointer-events:none;
+}
+
+@keyframes floatUp{
+    from{
+        transform:translateY(0);
+        opacity:1;
+    }
+    to{
+        transform:translateY(-120vh);
+        opacity:0;
+    }
+}
+
+/* Fireworks Canvas */
+#fireworks{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+}
+
+/* Mobile */
+@media(max-width:768px){
+
+.hero-text h1{
+font-size:42px;
+}
+
+.hero-text h2{
+font-size:28px;
+}
+
+section h1{
+font-size:36px;
+}
+
+.time div{
+width:100px;
+}
+
+}
