@@ -8,7 +8,41 @@ You light up my world with your smile, warm my heart with your love, and make ev
 
 I promise to love you, support you, and make you smile for all the days to come. You deserve all the happiness in the world, and I'll spend every moment trying to give it to you.
 
-**Wishing you the most wonderful birthday filled with love, laughter, and cherished memories!** 💕
+---
+
+## 📸 Cherished Moments With You
+
+### Photo 1:
+**"Even the simplest moments are special when spent with you. 💕 Enjoying life, one smile at a time."**
+
+![Photo 1 - Juliet at KFC](https://github.com/Rambo9378/Rambo9378/assets/images/photo1.jpg)
+
+---
+
+### Photo 2:
+**"Your smile is my favorite adventure. Ready to conquer the world with you by my side! 🏍️💕"**
+
+![Photo 2 - Helmet Selfie](https://github.com/Rambo9378/Rambo9378/assets/images/photo2.jpg)
+
+---
+
+### Photo 3:
+**"Sweetness in every moment - just like you, my love. 🍦✨"**
+
+![Photo 3 - Ice Cream Joy](https://github.com/Rambo9378/Rambo9378/assets/images/photo3.jpg)
+
+---
+
+### Photo 4:
+**"You light up my evenings like the stars above. Absolutely breathtaking, my Juliet. 🌹💫"**
+
+![Photo 4 - Evening Beauty](https://github.com/Rambo9378/Rambo9378/assets/images/photo4.jpg)
+
+---
+
+## 💕 My Promise to You
+
+**Wishing you the most wonderful birthday filled with love, laughter, and cherished memories!** 
 
 With all my love and affection,
 **Your Rambo** 💑
@@ -25,3 +59,5 @@ With all my heart 💕✨
 ---
 
 *"In my life, you are my greatest blessing and my sweetest dream come true."*
+
+**Happy Birthday, My Love! 🎉💕🌹**
